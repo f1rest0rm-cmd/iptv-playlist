@@ -1,0 +1,614 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9g5NUSyMS2OB-fZCEMSCdLFnAxKutGuycn9clJfdVMT7e2VKH&usqp=CAU",Sport Word 2025
+#EXTVLCOPT:http-referrer=https://warpdooball.net/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/106.0.0.0 Safari/537.36
+https://cdn1.googlecdnforstreaming.live/live/monomax1/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://img2.pic.in.th/pic/mononmax-Sport.jpg",Monomax 1
+#EXTVLCOPT:http-referrer=https://footballsod.live/
+https://cdn1.googlecdn.live/4k/monomax1/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://img2.pic.in.th/pic/mononmax-Sport.jpg",Monomax 1
+#EXTVLCOPT:http-referrer=https://github.com/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://raw.githubusercontent.com/tamfan46/MIAdata/refs/heads/main/monoplus.m3u8
+#EXTINF:-1 tvg-logo="https://img2.pic.in.th/pic/mononmax-Sport.jpg",Monomax 1
+#EXTVLCOPT:http-referrer=https://warpdooball.net/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://cdn1.googlecdnforstreaming.live/live/monomax1/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://img2.pic.in.th/pic/mononmax-Sport.jpg",Monomax 2
+#EXTVLCOPT:http-referrer=https://warpdooball.net/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://cdn1.googlecdnforstreaming.live/live/monomax-2/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://img2.pic.in.th/pic/mononmax-Sport.jpg",Monomax 2
+#EXTVLCOPT:http-referrer=https://github.com/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://raw.githubusercontent.com/tamfan46/MIAdata/refs/heads/main/Monomax2.m3u8
+#EXTINF:-1 tvg-logo="https://img2.pic.in.th/pic/mononmax-Sport.jpg",Monomax 2
+#EXTVLCOPT:http-referrer=https://warpdooball.net/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://raw.githubusercontent.com/tamfan46/MIAdata/refs/heads/main/monoplus2.m3u8
+#EXTINF:-1 tvg-logo="https://img2.pic.in.th/pic/mononmax-Sport.jpg",Monomax 3
+#EXTVLCOPT:http-referrer=https://warpdooball.net/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://raw.githubusercontent.com/tamfan46/MIAdata/refs/heads/main/Monomax3.m3u8
+#EXTINF:-1 tvg-logo="https://img2.pic.in.th/pic/mononmax-Sport.jpg",Monomax 3
+#EXTVLCOPT:http-referrer=https://www.88-hd.com/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://raw.githubusercontent.com/tamfan46/MIAdata/refs/heads/main/mono66/monomax3.m3u8
+#EXTINF:-1 tvg-logo="https://img2.pic.in.th/pic/mononmax-Sport.jpg",Monomax 3
+#EXTVLCOPT:http-referrer=https://warpdooball.net/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://cdn1.googlecdnforstreaming.live/live/ais-monomax-3/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://img2.pic.in.th/pic/mononmax-Sport.jpg",Monomax 4
+#EXTVLCOPT:http-referrer=https://www.livezod.com/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://raw.githubusercontent.com/tamfan46/MIAdata/refs/heads/main/Monomax4.m3u8
+#EXTINF:-1 tvg-logo="https://img2.pic.in.th/pic/mononmax-Sport.jpg",Monomax 4
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://goal-th.com/ªèÍ§ÃÒÂ¡ÒÃ·ÕÇÕ/?id=608&tv=Monomax4âÁâ¹áÁ¡«ì4
+#EXTINF:-1 tvg-logo="https://img2.pic.in.th/pic/mononmax-Sport.jpg",Monomax 4
+#EXTVLCOPT:http-referrer=https://warpdooball.net/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://cdn1.googlecdnforstreaming.live/live/ais-monomax-4/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://img2.pic.in.th/pic/mononmax-Sport.jpg",MONOMAX 5
+#EXTVLCOPT:http-referrer=https://github.com/
+https://raw.githubusercontent.com/tamfan46/MIAdata/refs/heads/main/Monomax5.m3u8
+#EXTINF:-1 tvg-logo="https://img2.pic.in.th/pic/mononmax-Sport.jpg",MONOMAX 5
+#EXTVLCOPT:http-referrer=https://github.com/
+https://raw.githubusercontent.com/tamfan46/MIAdata/refs/heads/main/mono66/monomax5.m3u8
+#EXTINF:-1 tvg-logo="https://img2.pic.in.th/pic/mononmax-Sport.jpg",MONOMAX 5
+#EXTVLCOPT:http-referrer=https://warpdooball.net/
+https://cdn1.googlecdnforstreaming.live/live/monomax-5/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://img2.pic.in.th/pic/mononmax-Sport.jpg",MONOMAX 6
+#EXTVLCOPT:http-referrer=https://github.com/
+https://raw.githubusercontent.com/tamfan46/MIAdata/refs/heads/main/Monomax6.m3u8
+#EXTINF:-1 tvg-logo="https://img2.pic.in.th/pic/mononmax-Sport.jpg",MONOMAX 6
+#EXTVLCOPT:http-referrer=https://github.com/
+https://raw.githubusercontent.com/tamfan46/MIAdata/refs/heads/main/mono66/monomax6.m3u8
+#EXTINF:-1 tvg-logo="https://img2.pic.in.th/pic/mononmax-Sport.jpg",MONOMAX 7
+#EXTVLCOPT:http-referrer=https://github.com/
+https://raw.githubusercontent.com/tamfan46/MIAdata/refs/heads/main/Monomax7.m3u8
+#EXTINF:-1 tvg-logo="https://img2.pic.in.th/pic/mononmax-Sport.jpg",MONOMAX 7
+#EXTVLCOPT:http-referrer=https://github.com/
+https://raw.githubusercontent.com/tamfan46/MIAdata/refs/heads/main/mono66/monomax7.m3u8
+#EXTINF:-1 tvg-logo="https://img2.pic.in.th/pic/mononmax-Sport.jpg",MONOMAX 8
+#EXTVLCOPT:http-referrer=https://github.com/
+https://raw.githubusercontent.com/tamfan46/MIAdata/refs/heads/main/Monomax8.m3u8
+#EXTINF:-1 tvg-logo="https://img2.pic.in.th/pic/mononmax-Sport.jpg",MONOMAX 8
+#EXTVLCOPT:http-referrer=https://github.com/
+https://raw.githubusercontent.com/tamfan46/MIAdata/refs/heads/main/mono66/monomax8.m3u8
+#EXTINF:-1 tvg-logo="https://img2.pic.in.th/pic/mononmax-Sport.jpg",MONOMAX 9
+#EXTVLCOPT:http-referrer=https://github.com/
+https://raw.githubusercontent.com/tamfan46/MIAdata/refs/heads/main/Monomax9.m3u8
+#EXTINF:-1 tvg-logo="https://img2.pic.in.th/pic/mononmax-Sport.jpg",MONOMAX 9
+#EXTVLCOPT:http-referrer=https://github.com/
+https://raw.githubusercontent.com/tamfan46/MIAdata/refs/heads/main/mono66/monomax9.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QRjkdNF.png",Astro Premier1
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://goal-th.com/ªèÍ§ÃÒÂ¡ÒÃ·ÕÇÕ/?id=537&tv=AstroPremierLeague
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QRjkdNF.png",Astro Premier1
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+http://tbtv.me:2095/play/live.php?mac=00:1A:79:E7:32:0C&stream=186387&extension=ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8aaF0dL.png",Astro Premier2
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://goal-th.com/ªèÍ§ÃÒÂ¡ÒÃ·ÕÇÕ/?id=536&tv=AstroPremierLeague2
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8aaF0dL.png",Astro Premier2
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+http://tbtv.me:2095/play/live.php?mac=00:1A:79:E7:32:0C&stream=186388&extension=ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dR0DfvN.png",Astro Football
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://goal-th.com/ªèÍ§ÃÒÂ¡ÒÃ·ÕÇÕ/?id=534&tv=AstroFootball
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dR0DfvN.png",Astro Football
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+http://tbtv.me:2095/play/live.php?mac=00:1A:79:E7:32:0C&stream=186390&extension=ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/lJczzFE.png",Sky Sports Football
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://www.ball24.tv/allchannel/?id=skysportsfootball
+#EXTINF:-1 tvg-logo="https://i.imgur.com/lJczzFE.png",Sky Sports Football
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://7pal.short.gy/ssportsfb
+#EXTINF:-1 tvg-logo="https://i.imgur.com/arDXxug.png",Sky Sports Epl
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://7pal.short.gy/ssportspl
+#EXTINF:-1 tvg-logo="https://i.imgur.com/arDXxug.png",Sky Sports Epl
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+http://tbtv.me:2095/play/live.php?mac=00:1A:79:E7:32:0C&stream=175180&extension=ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bkDFZW5.png",Prima Sport1
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://dookeela2.live/live-tv/primasport1
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HMwqcHX.png",FWSport
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://www.inwiptv.com/player_demo.php?channel=89782
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HIcVnMV.png",beIN Sports1-A????
+#EXTVLCOPT:http-referrer=https://warpdooball.net/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://cdn1.googlecdnforstreaming.live/live/bein1/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HIcVnMV.png",beIN Sports1-B????
+#EXTVLCOPT:http-referrer=https://www.andaman888th.net/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://cdnsv1.bunnycdncloud.com/andaman888th/bein1/th-sport/bein1/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HIcVnMV.png",beIN Sports1-C????
+#EXTVLCOPT:http-referrer=https://doolive4k.tv/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://dolive.thaim3u.com/doolive4k-tv/siamsport-1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HIcVnMV.png",beIN Sports1-D????
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://goal-th.com/ªèÍ§ÃÒÂ¡ÒÃ·ÕÇÕ/?id=44&tv=ºÕÍÔ¹Ê»ÍµÊì1
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HIcVnMV.png",beIN Sports1-E????
+#EXTVLCOPT:http-referrer=https://www.madoohd.com/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://www.livedoomovies.com:4432/02_epl1_720p/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HIcVnMV.png",beIN Sports1-F????
+#EXTVLCOPT:http-referrer=https://www.ball24.tv/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://www.ball24.tv/allchannel/?id=bein1
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Qz0dlG5.png",beIN Sports2-A????
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://www.ball24.tv/allchannel/?id=bein2
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Qz0dlG5.png",beIN Sports2-B????
+#EXTVLCOPT:http-referrer=https://www.andaman888th.net/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://cdnsv1.bunnycdncloud.com/andaman888th/bein2/th-sport/bein2/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Qz0dlG5.png",beIN Sports2-C????
+#EXTVLCOPT:http-referrer=https://fw4free.com/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://fw4free.inwstream.com/fw4free/bein2.stream/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/YprJFA2.png",beIN Sports3-A????
+#EXTVLCOPT:http-referrer=https://www.andaman888th.net/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://cdnsv1.bunnycdncloud.com/andaman888th/bein3/th-sport/bein3/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/YprJFA2.png",beIN Sports3-B????
+#EXTVLCOPT:http-referrer=https://doolive4k.tv/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://dolive.thaim3u.com/doolive4k-tv/siamsport-3/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/YprJFA2.png",beIN Sports3-C????
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://www.ball24.tv/allchannel/?id=bein3
+#EXTINF:-1 tvg-logo="https://i.imgur.com/YprJFA2.png",beIN Sports3-D????
+#EXTVLCOPT:http-referrer=https://www.madoohd.com/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://www.livedoomovies.com:4432/02_epl2_720p/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9djKf5y.png",Sports1-A🇹🇭
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://dookeela2.live/live-tv/tsp1
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9djKf5y.png",Sports1-B🇹🇭
+#EXTVLCOPT:http-referrer=https://doolive4k.tv/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://dolive.thaim3u.com/doolive4k-tv/siamsport-4/chunks.m3u8?
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9djKf5y.png",Sports1-C🇹🇭
+#EXTVLCOPT:http-referrer=https://www.madoohd.com/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://www.livedoomovies.com:4432/02_2sporthd1_720p/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9djKf5y.png",Sports1-D🇹🇭
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://www.ball24.tv/allchannel/?id=truesporthd
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9djKf5y.png",Sports1-E🇹🇭
+#EXTVLCOPT:http-referrer=https://www.andaman888th.net/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://cdnsv1.bunnycdncloud.com/andaman888th/truesporthd1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9djKf5y.png",Sports1-F🇹🇭
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+http://tbtv.me:2095/play/live.php?mac=00:1A:79:E7:32:0C&stream=186604&extension=ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/d0P89YT.png",Sports2-A🇹🇭
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://dookeela2.live/live-tv/tsp2
+#EXTINF:-1 tvg-logo="https://i.imgur.com/d0P89YT.png",Sports2-B🇹🇭
+#EXTVLCOPT:http-referrer=https://doolive4k.tv/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://dolive.thaim3u.com/doolive4k-tv/siamsport-5/chunks.m3u8?
+#EXTINF:-1 tvg-logo="https://i.imgur.com/d0P89YT.png",Sports2-C🇹🇭
+#EXTVLCOPT:http-referrer=https://www.andaman888th.net/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://cdnsv1.bunnycdncloud.com/andaman888th/truesporthd2/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/d0P89YT.png",Sports2-D🇹🇭
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://www.ball24.tv/allchannel/?id=truesporthd2
+#EXTINF:-1 tvg-logo="https://i.imgur.com/d0P89YT.png",Sports2-E🇹🇭
+#EXTVLCOPT:http-referrer=https://www.madoohd.com/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://sport.livedoomovies.com:4432/02_2sporthd2_720p/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/d0P89YT.png",Sports2-F🇹🇭
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+http://tbtv.me:2095/play/live.php?mac=00:1A:79:E7:32:0C&stream=186594&extension=ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Skd29dj.png",Sports3-A🇹🇭
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://dookeela2.live/live-tv/tsp3
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Skd29dj.png",Sports3-B🇹🇭
+#EXTVLCOPT:http-referrer=https://doolive4k.tv/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://dolive.thaim3u.com/doolive4k-tv/siamsport-6/chunks.m3u8?
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Skd29dj.png",Sports3-C🇹🇭
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://www.ball24.tv/allchannel/?id=truesporthd3
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Skd29dj.png",Sports3-D🇹🇭
+#EXTVLCOPT:http-referrer=https://www.madoohd.com/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://www.livedoomovies.com:4432/02_2sporthd3_720p/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Skd29dj.png",Sports3-E🇹🇭
+#EXTVLCOPT:http-referrer=https://www.andaman888th.net/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://cdnsv1.bunnycdncloud.com/andaman888th/truesporthd3/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Skd29dj.png",Sports3-F🇹🇭
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+http://tbtv.me:2095/play/live.php?mac=00:1A:79:E7:32:0C&stream=186602&extension=ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SodCznt.png",Sports4-A🇹🇭
+#EXTVLCOPT:http-referrer=https://doolive4k.tv/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://dolive.thaim3u.com/doolive4k-tv/siamsport-7/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SodCznt.png",Sports4-B🇹🇭
+#EXTVLCOPT:http-referrer=https://www.andaman888th.net/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://cdnsv1.bunnycdncloud.com/andaman888th/truesporthd4/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SodCznt.png",Sports4-C🇹🇭
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://ball67.com/channels/truesports4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SodCznt.png",Sports4-D🇹🇭
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://dookeela2.live/live-tv/tsp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5BGFX5i.png",3BB Sports1
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://goal-th.com/ช่องรายการทีวี/?id=419&tv=SportsOne
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5BGFX5i.png",3BB Sports1
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://dookeela2.live/live-tv/3bbsports1
+#EXTINF:-1 tvg-logo="https://cdn.imgchest.com/files/7kzcaw9vqg7.png",Sky Sport Basket-A🇮🇹
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+http://exm3u.extraott.com:80/ZUL96376/UG4VTW4E/194223
+#EXTINF:-1 tvg-logo="https://cdn.imgchest.com/files/7kzcaw9vqg7.png",Sky Sport Basket-B🇮🇹
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+http://tbtv.me:2095/play/live.php?mac=00:1A:79:E7:32:0C&stream=98255&extension=ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mBHsjsJ.png",NBA TV-A🇺🇸
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://fl5.moveonjoy.com/NBA_TV/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mBHsjsJ.png",NBA TV-B🇺🇸
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+http://fortv.cc:8080/PyRR3Hy/DthK0fv/20073
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mBHsjsJ.png",NBA TV-C🇺🇸
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+http://tbtv.me:2095/play/live.php?mac=00:1A:79:E7:32:0C&stream=186540&extension=ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pLnOtrJ.png",NBA TV
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://dookeela.live/live-tv/nba
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pLnOtrJ.png",NBA TV
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://goal-th.com/ช่องรายการทีวี/?id=61&tv=NBATV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pLnOtrJ.png",NBA TV
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+http://49.0.64.96:8007/NBA
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pRo2Hxa.png",ESPNU🇺🇸
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://fl5.moveonjoy.com/ESPN_U/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AWdzzQZ.png",ESPN1-A🇺🇸
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+http://tbtv.me:2095/play/live.php?mac=00:1A:79:E7:32:0C&stream=133967&extension=ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AWdzzQZ.png",ESPN1-B🇺🇸
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+http://fortv.cc:8080/PyRR3Hy/DthK0fv/14197
+#EXTINF:-1 tvg-logo="https://i.imgur.com/kCFxK0o.png",ESPN2-A🇺🇸
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://fl5.moveonjoy.com/ESPN_2/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/kCFxK0o.png",ESPN2-B🇺🇸
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+http://tbtv.me:2095/play/live.php?mac=00:1A:79:E7:32:0C&stream=133964&extension=ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/kTSQ5TQ.png",TSN1🇨🇦
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+http://tbtv.me:2095/play/live.php?mac=00:1A:79:E7:32:0C&stream=134280&extension=ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HBKPAZc.png",TSN2🇨🇦
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://fl5.moveonjoy.com/TSN_2/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0oT9q4d.png",TSN3🇨🇦
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://fl5.moveonjoy.com/TSN_3/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/vu9vD2u.png",TSN4-A🇨🇦
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://fl5.moveonjoy.com/TSN_4/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/aY3mX8z.png",TSN5🇨🇦
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://fl5.moveonjoy.com/TSN_5/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ts0YsGe.png",Arena Sport1
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+http://tbtv.me:2095/play/live.php?mac=00:1A:79:E7:32:0C&stream=536698&extension=ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/g7W56S6.png",Arena Sport2
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+http://tbtv.me:2095/play/live.php?mac=00:1A:79:E7:32:0C&stream=536699&extension=ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6aFNy2b.png",Arena Sport3
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+http://tbtv.me:2095/play/live.php?mac=00:1A:79:E7:32:0C&stream=536700&extension=ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/gGEXfLb.png",Arena Sport4
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+http://tbtv.me:2095/play/live.php?mac=00:1A:79:E7:32:0C&stream=536701&extension=ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yWpVmaa.png",TNT SportS 1-A🇬🇧
+#EXTVLCOPT:http-referrer=https://www.andaman888th.net/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://cdnsv1.bunnycdncloud.com/andaman888th/btsport1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yWpVmaa.png",TNT SportS 1-B🇬🇧
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://dookeela2.live/live-tv/btsport1
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RDE3VDw.png",TNT SportS 2-A🇬🇧
+#EXTVLCOPT:http-referrer=https://www.andaman888th.net/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://cdnsv1.bunnycdncloud.com/andaman888th/btsport2/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RDE3VDw.png",TNT SportS 2-B🇬🇧
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://dookeela2.live/live-tv/btsport2
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9VK2HPT.png",TNT SportS 3-A🇬🇧
+#EXTVLCOPT:http-referrer=https://www.andaman888th.net/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://cdnsv1.bunnycdncloud.com/andaman888th/btsport3/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9VK2HPT.png",TNT SportS 3-B🇬🇧
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://dookeela2.live/live-tv/btsport3
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9zSD1Cg.png",TNT SportS4-A🇬🇧
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://dookeela2.live/live-tv/btsport4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9zSD1Cg.png",TNT SportS4-B🇬🇧
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://www.ball24.tv/allchannel/?id=tntsports4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Zjwyqr1.png",SPORT TV1🇵🇹
+#EXTVLCOPT:http-referrer=https://warpdooball.net/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://cdn1.googlecdnforstreaming.live/live/sporttv1/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pL6eLgV.png",SPORT TV2🇵🇹
+#EXTVLCOPT:http-referrer=https://warpdooball.net/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://cdn1.googlecdnforstreaming.live/live/sporttv2/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/TeVTCFk.png",SPORT TV3🇵🇹
+#EXTVLCOPT:http-referrer=https://warpdooball.net/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://cdn1.googlecdnforstreaming.live/live/sporttv3/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rUWFbsR.png",SPORT TV4🇵🇹
+#EXTVLCOPT:http-referrer=https://warpdooball.net/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://cdn1.googlecdnforstreaming.live/live/sporttv4/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/YNdA8vj.png",SPORT TV5🇵🇹
+#EXTVLCOPT:http-referrer=https://warpdooball.net/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://cdn1.googlecdnforstreaming.live/live/sporttv5/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Q4Oolgn.png",Fox Sports 1-A🇺🇸
+#EXTVLCOPT:http-referrer=https://warpdooball.net/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://cdn1.googlecdnforstreaming.live/live/foxsports1usa/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Q4Oolgn.png",Fox Sports 1-B🇺🇸
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://fl4.moveonjoy.com/FOX_Sports_1/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Q4Oolgn.png",Fox Sports 1-C🇺🇸
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+http://tbtv.me:2095/play/live.php?mac=00:1A:79:E7:32:0C&stream=133975&extension=ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Q4Oolgn.png",Fox Sports 1-D🇺🇸
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+http://23.237.104.106:8080/USA_FS1/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nkU7DBG.png",Fox Sports 2-A🇺🇸
+#EXTVLCOPT:http-referrer=https://warpdooball.net/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://cdn1.googlecdnforstreaming.live/live/foxsports2usa/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nkU7DBG.png",Fox Sports 2-B🇺🇸
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+http://tbtv.me:2095/play/live.php?mac=00:1A:79:E7:32:0C&stream=134046&extension=ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nkU7DBG.png",Fox Sports 2-C🇺🇸
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+http://23.237.104.106:8080/USA_FS2/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8rs2TtG.png",Astro Grandstand-A🇲🇾
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://goal-th.com/ช่องรายการทีวี/?id=535&tv=AstroGrandstand
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8rs2TtG.png",Astro Grandstand-B🇲🇾
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+http://tbtv.me:2095/play/live.php?mac=00:1A:79:E7:32:0C&stream=186389&extension=ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/x9KbCbJ.png",Astro SportsPlus-A🇲🇾
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://goal-th.com/ช่องรายการทีวี/?id=539&tv=AstroSportsPlus
+#EXTINF:-1 tvg-logo="https://i.imgur.com/x9KbCbJ.png",Astro SportsPlus-B🇲🇾
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://dookeela2.live/live-tv/astrosportsplus
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0RQXCJQ.png",CBS Sports🇺🇸
+#EXTVLCOPT:http-referrer=https://warpdooball.net/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://cdn1.googlecdnforstreaming.live/live/cbssports/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/scQstjq.png",BIG Network🇺🇸
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://fl3.moveonjoy.com/BIG_TEN_NETWORK/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pSFV3Ci.png",ACCN ESPN
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://fl3.moveonjoy.com/ACC_NETWORK/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0JFKtFi.png",Yes Network
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://fl4.moveonjoy.com/YES_NETWORK/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ldf74jZ.png",Pac12Insider
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://pac12-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/wVEenIN.png",Unbeaten Sports
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://jmp2.uk/sam-US1400008DW.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/WboL5e7.png",SportsTVPlus
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://www.distro.tv/live/sportstvplus/
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5BGFX5i.png",3BB Sports1
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://goal-th.com/ช่องรายการทีวี/?id=419&tv=SportsOne
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5BGFX5i.png",3BB Sports1
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://dookeela2.live/live-tv/3bbsports1
+#EXTINF:-1 tvg-logo="https://i.imgur.com/OxyDOgq.png",Red Bull
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SW40u5V.png",Extreme
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+http://exm3u.extraott.com:80/ZUL96376/UG4VTW4E/401508687
+#EXTINF:-1 tvg-logo="https://cdn.imgchest.com/files/yrgcnabv2a4.png",Xtrem Sports
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://streams.sofast.tv/title-XTREM-SPORTS-ENG_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EdqUEbZ.png",FuelTV
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvemeaen-lggb/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.imgchest.com/files/yd5ceg9jkw4.png",AbsintheTV
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://streams.sofast.tv/title-absinthetv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/254b2fef-a3dd-4a6d-af18-38711e02e31c/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.imgchest.com/files/49zc29e6lky.png",GoProTV
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://watch.freelivesports.tv/pages/discover/e/live-tv?channel=67ad38735451dfa36d3d3d1a
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Bd6IF0Y.png",Nitro Circus
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://www.cxtvlive.com/live-tv/bike-mag
+#EXTINF:-1 tvg-logo="https://i.imgur.com/zOFc1eT.png",SportOutdoor.tv
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://jmp2.uk/sam-ITBA3300022EA.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/VyRxzfw.png",People Are Awesome
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://jukin-peopleareawesome-2-in.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/aJvqCh9.png",World of Freesports
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://watch.freelivesports.tv/pages/discover/e/live-tv?channel=6675bbd47620a64769e3aaa7
+#EXTINF:-1 tvg-logo="https://i.imgur.com/iEeeud5.png",Adventure Zone
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://adventurezonelive.b-cdn.net/streams/adventure-zone-global/rendition2.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/LMidQaV.png",Adventure Sports 
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://www.distro.tv/live/adventure-sports-tv/
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mPRmrUk.png",Teton
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://www.distro.tv/live/teton-gravity-research/
+#EXTINF:-1 tvg-logo="https://i.imgur.com/H6m92IT.png",Slopes
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://www.distro.tv/live/ski-tv/
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZvsAAoc.png",UNREEL
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://watch.freelivesports.tv/pages/discover/e/live-tv?channel=6675ba96b9ab4742a8a8ccb5
+#EXTINF:-1 tvg-logo="https://i.imgur.com/xaWfOpO.png",HorizonSports
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://www.distro.tv/live/horizon-sports/
+#EXTINF:-1 tvg-logo="https://i.imgur.com/qAjJtSr.png",Nautical
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://streams2.sofast.tv/ptnr-stirr/genre-Sports/lang-English/ctgr-Sport/title-Nautical_TV/vglive-sk-231198/index_4.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/NLmPdLG.png",Surfer
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://www.cxtvlive.com/live-tv/surfer
+#EXTINF:-1 tvg-logo="https://i.imgur.com/BfmPM8q.png",Outside TV
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://outsidetvplus-distro.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.dooballfree24hr.com/wp-content/uploads/2022/04/truesport1.jpg",TSP HD1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36
+https://www.livedoomovies.com:4432/02_2sporthd1_720p/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://dookeela.live/uploads/1664499966.png",TSP HD2
+#EXTVLCOPT:http-referrer=https://dookeela.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36
+https://dookeela.live/live-tv/tsp2
+#EXTINF:-1 tvg-logo="https://dookeela.live/uploads/1664802480.png",TSP HD3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36
+https://www.livedoomovies.com:4432/02_2sporthd3_720p/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://rentapi.blackboxsys.net/images/png/hd-tsport4.png",TSP HD4
+#EXTVLCOPT:http-referrer=https://dookeela.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36
+https://dookeela.live/live-tv/tsp4
+#EXTINF:-1 tvg-logo="https://dookeela.live/uploads/1664847910.png",TSP SD5
+#EXTVLCOPT:http-referrer=https://dooballfree.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36
+https://dolive.thaim3u.com/xstream/siamsport-11/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://dookeela.live/uploads/1664847921.png",TSP SD7
+#EXTVLCOPT:http-referrer=https://dookeela.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36
+https://dookeela.live/live-tv/tsp7
+#EXTINF:-1 tvg-logo="https://dookeela.live/uploads/1664847921.png",TSPORTS7
+#EXTVLCOPT:http-referrer=https://goal-th.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36
+https://dookeela.live/live-tv/tsports7
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HVLoTk3.png",NBA TV
+#EXTVLCOPT:http-referrer=https://claplivehdplay.ru/
+#EXTVLCOPT:http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://webhdrus.onlinehdhls.ru/lb/premium404/index.m3u8
+#EXTINF:-1 tvg-logo="https://dookeela.live/uploads/1664532126.png",NBA TV
+#EXTVLCOPT:http-referrer=https://dookeela.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/106.0.0.0 Safari/537.36
+https://dookeela.live/live-tv/nba
+#EXTINF:-1 tvg-logo="https://dookeela.live/uploads/1664532126.png",NBA TV
+#EXTVLCOPT:http-referrer=https://dookeela.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/106.0.0.0 Safari/537.36
+https://dookeela.live/live-tv/nba
+#EXTINF:-1 tvg-logo="https://www.img02.xyz/assets/img/ch_logo/hd-spotv1.png",SPOTV1
+#EXTVLCOPT:http-referrer=https://warpdooball.net/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36
+https://cdn1.googlecdnforstreaming.live/live/spotv/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://dooball2you.com/wp-content/uploads/2023/09/bein1.jpg",BEIN1
+#EXTVLCOPT:http-referrer=https://dookeela.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36
+https://dookeela.live/live-tv/bein1
+#EXTINF:-1 tvg-logo="https://dooball2you.com/wp-content/uploads/2023/09/bein1.jpg",BEIN 1
+#EXTVLCOPT:http-referrer=https://fw4free.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36
+https://fw4free.inwstream.com/fw4free/bein1.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://58-64-52-73-rewriter.ais-vidnt.com/ais/play/origin/LIVE///channelicon//beIN_SPORTS_2.png",BEIN2
+#EXTVLCOPT:http-referrer=https://dookeela.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36
+https://dookeela.live/live-tv/bein2
+#EXTINF:-1 tvg-logo="https://58-64-52-73-rewriter.ais-vidnt.com/ais/play/origin/LIVE///channelicon//beIN_SPORTS_2.png",BEIN 2
+#EXTVLCOPT:http-referrer=https://fw4free.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36
+https://fw4free.inwstream.com/fw4free/bein2.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dooball2you.com/wp-content/uploads/2023/09/bein3.jpg",BEIN3
+#EXTVLCOPT:http-referrer=https://dookeela.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36
+https://dookeela.live/live-tv/bein3
+#EXTINF:-1 tvg-logo="https://dooball2you.com/wp-content/uploads/2023/09/bein3.jpg",BEIN 3
+#EXTVLCOPT:http-referrer=https://fw4free.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36
+https://fw4free.inwstream.com/fw4free/bein3.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://img2.pic.in.th/pic/wwe2.png",WWE
+#EXTVLCOPT:http-referrer=https://goal-th.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36
+https://dookeela.live/live-tv/wwe
+#EXTINF:-1 tvg-logo="https://img5.pic.in.th/file/secure-sv1/obesports.png",One Sports🇵🇭
+http://tbtv.me:2095/play/live.php?mac=00:1A:79:E7:32:0C&stream=297658&extension=m3u8
+#EXTINF:-1 tvg-logo="https://img2.pic.in.th/pic/obesportsplus.png",One Sports Plus🇵🇭
+http://tbtv.me:2095/play/live.php?mac=00:1A:79:E7:32:0C&stream=297659&extension=m3u8
+#EXTINF:-1 tvg-logo="https://img2.imgbiz.com/imgbiz/daza1doo.png",DAZN 1-A🇩🇪
+https://dookeela.live/live-tv/dazn1
+#EXTINF:-1 tvg-logo="https://img2.imgbiz.com/imgbiz/daza1doo.png",DAZN 1-B🇩🇪
+#EXTVLCOPT:http-referrer=https://warpdooball.net/
+https://cdn1.googlecdnforstreaming.live/live/dazn1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://img2.imgbiz.com/imgbiz/daza1doo.png",DAZN 1-C🇩🇪
+#EXTVLCOPT:http-referrer=https://dookeela.live/
+https://cdn1.googlecdn.live:443/lsfb/dazn1/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://img2.imgbiz.com/imgbiz/daza1doo.png",DAZN 1-D🇩🇪
+#EXTVLCOPT:http-user-agent=http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://ddy6new.newkso.ru/ddy6/premium426/mono.m3u8
+#EXTINF:-1 tvg-logo="https://img2.imgbiz.com/imgbiz/daza1doo.png",DAZN 1-E🇩🇪
+http://tbtv.me:2095/play/live.php?mac=00:1A:79:E7:32:0C&stream=374410&extension=ts
+#EXTINF:-1 tvg-logo="https://img2.imgbiz.com/imgbiz/daza2doo.png",DAZN 2-A🇩🇪
+https://dookeela.live/live-tv/dazn2
+#EXTINF:-1 tvg-logo="https://img2.imgbiz.com/imgbiz/daza2doo.png",DAZN 2-B🇩🇪
+#EXTVLCOPT:http-referrer=https://warpdooball.net/
+https://cdn1.googlecdnforstreaming.live/live/dazn2/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://img2.imgbiz.com/imgbiz/daza2doo.png",DAZN 2-C🇩🇪
+#EXTVLCOPT:http-referrer=https://dookeela.live/
+https://cdn1.googlecdn.live:443/lsfb/dazn2/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://img2.imgbiz.com/imgbiz/daza2doo.png",DAZN 2-D🇩🇪
+#EXTVLCOPT:http-user-agent=http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://ddy6new.newkso.ru/ddy6/premium427/mono.m3u8
+#EXTINF:-1 tvg-logo="https://img2.imgbiz.com/imgbiz/daza2doo.png",DAZN 2-E🇩🇪
+http://tbtv.me:2095/play/live.php?mac=00:1A:79:E7:32:0C&stream=374411&extension=ts
+#EXTINF:-1 tvg-logo="https://img2.imgbiz.com/imgbiz/Channel_5.png",Channel 5-A🇬🇧
+#EXTVLCOPT:http-user-agent=http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://zekonew.newkso.ru/zeko/premium355/mono.m3u8
+#EXTINF:-1 tvg-logo="https://img2.imgbiz.com/imgbiz/Channel_5.png",Channel 5-B🇬🇧
+http://tbtv.me:2095/play/live.php?mac=00:1A:79:E7:32:0C&stream=175271&extension=ts
+#EXTINF:-1 tvg-logo="https://img2.imgbiz.com/imgbiz/SPORTTV1.png",SPORT TV1-A🇵🇹
+#EXTVLCOPT:http-referrer=https://warpdooball.net/
+https://cdn1.googlecdnforstreaming.live/live/sporttv1/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://img2.imgbiz.com/imgbiz/SPORTTV1.png",SPORT TV1-B🇵🇹
+#EXTVLCOPT:http-referrer=https://dookeela.live/
+https://cdn1.googlecdn.live:443/lsfb/sporttv1/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://img2.imgbiz.com/imgbiz/SPORTTV1.png",SPORT TV1-C🇵🇹
+#EXTVLCOPT:http-referrer=https://daddylive.dad/watch/stream-49.php
+#EXTVLCOPT:http-user-agent=http-user-agent=http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://top2new.newkso.ru/top2/eplayerSPORTTV1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://img2.imgbiz.com/imgbiz/SPORTTV1.png",SPORT TV1-D🇵🇹
+http://tbtv.me:2095/play/live.php?mac=00:1A:79:E7:32:0C&stream=78797&extension=ts&play_token=A3Tfx3gZck
+#EXTINF:-1 tvg-logo="https://rentapi.blackboxsys.net/images/png/uk-btsport1hd.png",TNT Sports 1
+#EXTVLCOPT:http-referrer=https://freetvdd.com/
+https://streaming.livescorethai.net/iptv/uk-btsport1hd.stream/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://rentapi.blackboxsys.net/images/png/uk-btsport2hd.png",TNT Sports 2
+#EXTVLCOPT:http-referrer=https://freetvdd.com/
+https://streaming.livescorethai.net/iptv/uk-btsport2hd.stream/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://rentapi.blackboxsys.net/images/png/uk-btsport3hd.png",TNT Sports 3 
+#EXTVLCOPT:http-referrer=https://freetvdd.com/
+https://streaming.livescorethai.net/iptv/uk-btsport3hd.stream/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://rentapi.blackboxsys.net/images/png/uk-btsport4hd.png",TNT Sports 4
+#EXTVLCOPT:http-referrer=https://freetvdd.com/
+https://streaming.livescorethai.net/iptv/uk-espn.stream/chunks.m3u8
